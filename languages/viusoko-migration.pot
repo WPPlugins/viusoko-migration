@@ -1,0 +1,2031 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Viusoko Migration package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Viusoko Migration 1.0.0\n"
+"Report-Msgid-Bugs-To: support@viusoko.com\n"
+"POT-Creation-Date: 2026-12-08 11:16+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: admin/class-admin.php:48 includes/class-updater.php:440
+msgid "Dashboard"
+msgstr ""
+
+#: admin/class-admin.php:49 admin/views/dashboard.php:147
+#: admin/views/layout.php:21
+msgid "Export Website"
+msgstr ""
+
+#: admin/class-admin.php:50 admin/views/dashboard.php:153
+#: admin/views/layout.php:22
+msgid "Import Website"
+msgstr ""
+
+#: admin/class-admin.php:51 admin/views/layout.php:23
+msgid "Backups"
+msgstr ""
+
+#: admin/class-admin.php:52 admin/views/layout.php:24
+msgid "Migration History"
+msgstr ""
+
+#: admin/class-admin.php:53 admin/views/layout.php:25
+msgid "Settings"
+msgstr ""
+
+#: admin/class-admin.php:54 admin/views/layout.php:26
+msgid "More Viusoko Plugins"
+msgstr ""
+
+#: admin/class-admin.php:86
+msgid "Viusoko Migration"
+msgstr ""
+
+#: admin/class-admin.php:160
+msgid "Preparing website"
+msgstr ""
+
+#: admin/class-admin.php:161
+msgid "Checking system requirements"
+msgstr ""
+
+#: admin/class-admin.php:162
+msgid "Scanning website files"
+msgstr ""
+
+#: admin/class-admin.php:163
+msgid "Exporting database"
+msgstr ""
+
+#: admin/class-admin.php:164
+msgid "Compressing website files"
+msgstr ""
+
+#: admin/class-admin.php:165
+msgid "Creating migration package"
+msgstr ""
+
+#: admin/class-admin.php:166
+msgid "Verifying package integrity"
+msgstr ""
+
+#: admin/class-admin.php:167 admin/class-admin.php:180
+msgid "Completing migration"
+msgstr ""
+
+#: admin/class-admin.php:170
+msgid "Validating package"
+msgstr ""
+
+#: admin/class-admin.php:171
+msgid "Preparing destination"
+msgstr ""
+
+#: admin/class-admin.php:172
+msgid "Creating recovery backup"
+msgstr ""
+
+#: admin/class-admin.php:173
+msgid "Extracting files"
+msgstr ""
+
+#: admin/class-admin.php:174
+msgid "Importing database"
+msgstr ""
+
+#: admin/class-admin.php:175
+msgid "Updating website URLs"
+msgstr ""
+
+#: admin/class-admin.php:176
+msgid "Rebuilding WordPress configuration"
+msgstr ""
+
+#: admin/class-admin.php:177
+msgid "Applying changes to your website"
+msgstr ""
+
+#: admin/class-admin.php:178
+msgid "Cleaning temporary files"
+msgstr ""
+
+#: admin/class-admin.php:179
+msgid "Running migration checks"
+msgstr ""
+
+#: admin/class-admin.php:183
+msgid "Exporting your website"
+msgstr ""
+
+#: admin/class-admin.php:184
+msgid "Creating a backup"
+msgstr ""
+
+#: admin/class-admin.php:185
+msgid "Importing a website"
+msgstr ""
+
+#: admin/class-admin.php:186
+msgid "Restoring a backup"
+msgstr ""
+
+#: admin/class-admin.php:189 admin/class-admin.php:382
+msgid "Pending"
+msgstr ""
+
+#: admin/class-admin.php:190 admin/class-admin.php:383
+msgid "Preparing"
+msgstr ""
+
+#: admin/class-admin.php:191 admin/class-admin.php:384
+msgid "Processing"
+msgstr ""
+
+#: admin/class-admin.php:192 admin/class-admin.php:385
+#: admin/views/history.php:26
+msgid "Completed"
+msgstr ""
+
+#: admin/class-admin.php:193 admin/class-admin.php:386
+#: admin/views/history.php:27
+msgid "Failed"
+msgstr ""
+
+#: admin/class-admin.php:194 admin/class-admin.php:217
+#: admin/class-admin.php:387 admin/views/history.php:28
+msgid "Cancelled"
+msgstr ""
+
+#: admin/class-admin.php:196 admin/class-admin.php:269
+#: admin/views/backups.php:29 admin/views/dashboard.php:66
+#: admin/views/history.php:52 admin/views/history.php:69
+msgid "Files"
+msgstr ""
+
+#: admin/class-admin.php:197
+msgid "Data processed"
+msgstr ""
+
+#: admin/class-admin.php:198
+msgid "Speed"
+msgstr ""
+
+#: admin/class-admin.php:199
+msgid "Time left in this stage"
+msgstr ""
+
+#: admin/class-admin.php:200
+msgid "Time elapsed"
+msgstr ""
+
+#: admin/class-admin.php:201 admin/views/history.php:53
+#: admin/views/history.php:70
+msgid "Tables"
+msgstr ""
+
+#: admin/class-admin.php:202 admin/views/dashboard.php:55
+msgid "Calculating…"
+msgstr ""
+
+#: admin/class-admin.php:203
+msgid "min"
+msgstr ""
+
+#: admin/class-admin.php:204
+msgid "sec"
+msgstr ""
+
+#: admin/class-admin.php:205
+msgid "h"
+msgstr ""
+
+#: admin/class-admin.php:206
+msgid "Cancel"
+msgstr ""
+
+#: admin/class-admin.php:207
+msgid "Cancelling…"
+msgstr ""
+
+#: admin/class-admin.php:208
+msgid "Cancel is disabled while your website is being switched over."
+msgstr ""
+
+#: admin/class-admin.php:209
+msgid "Hide"
+msgstr ""
+
+#: admin/class-admin.php:210
+msgid "Hiding this screen does not stop the work. Come back any time."
+msgstr ""
+
+#: admin/class-admin.php:211
+msgid "Critical step: please do not close this page or restart the server."
+msgstr ""
+
+#: admin/class-admin.php:212
+msgid "Working…"
+msgstr ""
+
+#: admin/class-admin.php:213
+msgid "Progress"
+msgstr ""
+
+#: admin/class-admin.php:214
+#, php-format
+msgid "Notices were recorded during this job: %s. Open the log for details."
+msgstr ""
+
+#: admin/class-admin.php:215
+msgid "All done!"
+msgstr ""
+
+#: admin/class-admin.php:216
+msgid "Something went wrong"
+msgstr ""
+
+#: admin/class-admin.php:218
+msgid "Retry from checkpoint"
+msgstr ""
+
+#: admin/class-admin.php:219
+msgid "Discard and clean up"
+msgstr ""
+
+#: admin/class-admin.php:220
+msgid "Download package"
+msgstr ""
+
+#: admin/class-admin.php:221 admin/views/history.php:84
+msgid "Download log"
+msgstr ""
+
+#: admin/class-admin.php:222 admin/class-admin.php:292
+msgid "View history"
+msgstr ""
+
+#: admin/class-admin.php:223
+msgid "Close"
+msgstr ""
+
+#: admin/class-admin.php:224
+msgid "Open the website"
+msgstr ""
+
+#: admin/class-admin.php:225
+msgid "Log in to the imported website"
+msgstr ""
+
+#: admin/class-admin.php:226
+msgid ""
+"The imported website replaced your users, so you may need to log in again "
+"with the username and password from the source website."
+msgstr ""
+
+#: admin/class-admin.php:227
+msgid ""
+"A recovery backup of your previous website was saved in Backups. You can "
+"restore it at any time."
+msgstr ""
+
+#: admin/class-admin.php:228
+msgid "Completed before the problem"
+msgstr ""
+
+#: admin/class-admin.php:229
+msgid "Not completed"
+msgstr ""
+
+#: admin/class-admin.php:230
+msgid "Your live website was not changed."
+msgstr ""
+
+#: admin/class-admin.php:231
+msgid ""
+"The failure happened while your website was being switched. Restore the "
+"recovery backup from the Backups page if anything looks wrong."
+msgstr ""
+
+#: admin/class-admin.php:232
+msgid ""
+"Connection to the server was interrupted. The job keeps running on the "
+"server; reconnecting…"
+msgstr ""
+
+#: admin/class-admin.php:233
+msgid "Confirm"
+msgstr ""
+
+#: admin/class-admin.php:234
+msgid "Yes, continue"
+msgstr ""
+
+#: admin/class-admin.php:235
+msgid "Keep it"
+msgstr ""
+
+#: admin/class-admin.php:236
+#, php-format
+msgid "Type %s to confirm"
+msgstr ""
+
+#: admin/class-admin.php:237
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: admin/class-admin.php:238
+msgid "Copied"
+msgstr ""
+
+#: admin/class-admin.php:239
+msgid "Uploading"
+msgstr ""
+
+#: admin/class-admin.php:240
+msgid "Upload complete"
+msgstr ""
+
+#: admin/class-admin.php:241
+msgid "Checking…"
+msgstr ""
+
+#: admin/class-admin.php:242
+msgid "Choose a .vwm package file first."
+msgstr ""
+
+#: admin/class-admin.php:243
+msgid "Only Viusoko migration packages (.vwm) are accepted."
+msgstr ""
+
+#: admin/class-admin.php:244
+msgid "Nothing selected."
+msgstr ""
+
+#: admin/class-admin.php:245
+msgid "Delete this package?"
+msgstr ""
+
+#: admin/class-admin.php:246
+msgid "The file is removed permanently from this server."
+msgstr ""
+
+#: admin/class-admin.php:247 admin/views/backups.php:72
+msgid "Delete"
+msgstr ""
+
+#: admin/class-admin.php:248
+msgid "Restore this backup?"
+msgstr ""
+
+#: admin/class-admin.php:249
+msgid ""
+"Your current website will be replaced with this backup. A recovery "
+"checkpoint of the current state is created first, so you can undo this."
+msgstr ""
+
+#: admin/class-admin.php:250 admin/class-admin.php:405
+#: admin/views/backups.php:71
+msgid "Restore"
+msgstr ""
+
+#: admin/class-admin.php:251
+msgid "Replace your website?"
+msgstr ""
+
+#: admin/class-admin.php:252
+msgid ""
+"The selected parts of this website will be overwritten with the package "
+"contents. A full recovery backup is created first."
+msgstr ""
+
+#: admin/class-admin.php:254 admin/views/settings.php:34
+msgid "Settings saved."
+msgstr ""
+
+#: admin/class-admin.php:255
+msgid "A migration is already running."
+msgstr ""
+
+#: admin/class-admin.php:256 admin/class-admin.php:286
+msgid "View progress"
+msgstr ""
+
+#: admin/class-admin.php:257
+msgid "OK"
+msgstr ""
+
+#: admin/class-admin.php:258
+msgid "Notice"
+msgstr ""
+
+#: admin/class-admin.php:259 includes/class-plugin.php:126
+msgid "Problem"
+msgstr ""
+
+#: admin/class-admin.php:260
+msgid "Info"
+msgstr ""
+
+#: admin/class-admin.php:261
+msgid "Installing…"
+msgstr ""
+
+#: admin/class-admin.php:262
+msgid "Installed"
+msgstr ""
+
+#: admin/class-admin.php:263 admin/views/plugins.php:62
+msgid "Activate"
+msgstr ""
+
+#: admin/class-admin.php:264
+msgid "You have the latest version."
+msgstr ""
+
+#: admin/class-admin.php:265
+#, php-format
+msgid "Version %s is available. Update it from the Plugins page."
+msgstr ""
+
+#: admin/class-admin.php:266
+msgid "Started"
+msgstr ""
+
+#: admin/class-admin.php:267 admin/views/export.php:49
+msgid "Folders"
+msgstr ""
+
+#: admin/class-admin.php:268 admin/views/export.php:54
+msgid "Database tables"
+msgstr ""
+
+#: admin/class-admin.php:270 admin/views/dashboard.php:67
+msgid "Media"
+msgstr ""
+
+#: admin/class-admin.php:271 admin/views/backups.php:28
+#: admin/views/backups.php:40 admin/views/dashboard.php:68
+#: admin/views/dashboard.php:112 includes/class-ajax.php:414
+msgid "Database"
+msgstr ""
+
+#: admin/class-admin.php:286 admin/class-admin.php:292
+msgid "Viusoko Migration:"
+msgstr ""
+
+#: admin/class-admin.php:286
+msgid "a migration is running."
+msgstr ""
+
+#: admin/class-admin.php:321
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: admin/class-admin.php:388
+msgid "Verified"
+msgstr ""
+
+#: admin/class-admin.php:389
+msgid "Not verified yet"
+msgstr ""
+
+#: admin/class-admin.php:402 admin/views/backups.php:22
+msgid "Export"
+msgstr ""
+
+#: admin/class-admin.php:403 admin/views/backups.php:21
+#: admin/views/settings.php:22 admin/views/settings.php:116
+msgid "Backup"
+msgstr ""
+
+#: admin/class-admin.php:404
+msgid "Import"
+msgstr ""
+
+#: admin/views/backups.php:23
+msgid "Recovery point"
+msgstr ""
+
+#: admin/views/backups.php:24
+msgid "Uploaded"
+msgstr ""
+
+#: admin/views/backups.php:27 admin/views/backups.php:40
+msgid "Full"
+msgstr ""
+
+#: admin/views/backups.php:30
+msgid "Custom"
+msgstr ""
+
+#: admin/views/backups.php:35
+msgid "Create a backup"
+msgstr ""
+
+#. translators: %d: number
+#: admin/views/backups.php:36
+#, php-format
+msgid ""
+"Keeps your latest %d backups automatically. The newest recovery point is "
+"never deleted."
+msgstr ""
+
+#: admin/views/backups.php:40 admin/views/export.php:33
+#: admin/views/import.php:71 admin/views/settings.php:124
+msgid "Files only"
+msgstr ""
+
+#: admin/views/backups.php:44
+msgid "Create backup"
+msgstr ""
+
+#: admin/views/backups.php:49
+msgid "Backups and packages"
+msgstr ""
+
+#. translators: 1: count 2: size
+#: admin/views/backups.php:50
+#, php-format
+msgid "%1$d file · %2$s"
+msgid_plural "%1$d files · %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/backups.php:52
+msgid "No backups yet. Create your first backup above."
+msgstr ""
+
+#: admin/views/backups.php:57 admin/views/backups.php:62
+msgid "Name"
+msgstr ""
+
+#: admin/views/backups.php:57 admin/views/backups.php:65
+msgid "Type"
+msgstr ""
+
+#: admin/views/backups.php:57 admin/views/backups.php:66
+msgid "Size"
+msgstr ""
+
+#: admin/views/backups.php:58 admin/views/backups.php:67
+msgid "Created"
+msgstr ""
+
+#: admin/views/backups.php:58 admin/views/backups.php:68
+#: admin/views/history.php:54 admin/views/history.php:71
+#: includes/class-plugin.php:124
+msgid "Status"
+msgstr ""
+
+#: admin/views/backups.php:58
+msgid "Actions"
+msgstr ""
+
+#: admin/views/backups.php:70
+msgid "Download"
+msgstr ""
+
+#. translators: %s: folder
+#: admin/views/backups.php:80
+#, php-format
+msgid ""
+"Stored in a private folder (%s). Files are never reachable by a public link; "
+"downloads need an administrator login."
+msgstr ""
+
+#. translators: %s: version
+#: admin/views/dashboard.php:41
+#, php-format
+msgid "Version %s is available."
+msgstr ""
+
+#: admin/views/dashboard.php:42
+msgid "Update from the Plugins page"
+msgstr ""
+
+#: admin/views/dashboard.php:50
+msgid "Your website"
+msgstr ""
+
+#: admin/views/dashboard.php:56
+msgid "Total size to migrate"
+msgstr ""
+
+#: admin/views/dashboard.php:69
+msgid "Recalculate"
+msgstr ""
+
+#: admin/views/dashboard.php:72
+msgid "Package sizes over time"
+msgstr ""
+
+#: admin/views/dashboard.php:73
+msgid "Sizes of your recent exports and backups"
+msgstr ""
+
+#: admin/views/dashboard.php:89
+msgid "Recent activity"
+msgstr ""
+
+#: admin/views/dashboard.php:90
+msgid "View all"
+msgstr ""
+
+#: admin/views/dashboard.php:94
+msgid "Nothing yet. Your exports, imports and backups will appear here."
+msgstr ""
+
+#. translators: %s: version
+#: admin/views/dashboard.php:114
+#, php-format
+msgid "Server %s"
+msgstr ""
+
+#: admin/views/dashboard.php:118
+msgid "Installation size"
+msgstr ""
+
+#: admin/views/dashboard.php:120
+msgid "WordPress files, plugins, themes, media"
+msgstr ""
+
+#: admin/views/dashboard.php:124
+msgid "Uploads"
+msgstr ""
+
+#. translators: %s: number
+#: admin/views/dashboard.php:126
+#, php-format
+msgid "%s files in total"
+msgstr ""
+
+#: admin/views/dashboard.php:126
+msgid "Media library"
+msgstr ""
+
+#: admin/views/dashboard.php:130 includes/class-system-info.php:65
+#: includes/class-system-info.php:67
+msgid "Free disk space"
+msgstr ""
+
+#: admin/views/dashboard.php:132 includes/class-system-info.php:65
+msgid "Not reported by your host"
+msgstr ""
+
+#: admin/views/dashboard.php:132
+msgid "Available for migrations"
+msgstr ""
+
+#: admin/views/dashboard.php:138
+msgid "Website"
+msgstr ""
+
+#: admin/views/dashboard.php:139
+msgid "Address"
+msgstr ""
+
+#: admin/views/dashboard.php:144
+msgid "Quick actions"
+msgstr ""
+
+#: admin/views/dashboard.php:148
+msgid "Package everything to move it somewhere else."
+msgstr ""
+
+#: admin/views/dashboard.php:154
+msgid "Bring a website here, even to a new domain."
+msgstr ""
+
+#: admin/views/dashboard.php:159
+msgid "Create Backup"
+msgstr ""
+
+#: admin/views/dashboard.php:160
+msgid "Save a restore point of your website right now."
+msgstr ""
+
+#: admin/views/dashboard.php:165
+msgid "Restore Backup"
+msgstr ""
+
+#: admin/views/dashboard.php:166
+msgid "Go back to a previous version of your website."
+msgstr ""
+
+#: admin/views/dashboard.php:173
+msgid "Dismiss"
+msgstr ""
+
+#: admin/views/dashboard.php:175 admin/views/plugins.php:24
+msgid "Discover More Plugins by Viusoko"
+msgstr ""
+
+#: admin/views/dashboard.php:176 admin/views/layout.php:26
+#: admin/views/plugins.php:25
+msgid ""
+"Explore more tools designed to make WordPress easier, smarter and more "
+"powerful."
+msgstr ""
+
+#: admin/views/dashboard.php:177
+msgid "Explore plugins"
+msgstr ""
+
+#: admin/views/export.php:19
+msgid "What do you want to export?"
+msgstr ""
+
+#: admin/views/export.php:20
+msgid ""
+"Not sure? Choose “Full website”. It contains everything needed to rebuild "
+"your site elsewhere."
+msgstr ""
+
+#: admin/views/export.php:24
+msgid "Full website"
+msgstr ""
+
+#: admin/views/export.php:25
+msgid "Database, plugins, themes, media and settings."
+msgstr ""
+
+#: admin/views/export.php:26
+msgid "Recommended"
+msgstr ""
+
+#: admin/views/export.php:29 admin/views/import.php:70
+#: admin/views/settings.php:123
+msgid "Database only"
+msgstr ""
+
+#: admin/views/export.php:30
+msgid "Posts, pages, users, orders and settings."
+msgstr ""
+
+#: admin/views/export.php:34
+msgid "Plugins, themes, media and WordPress files."
+msgstr ""
+
+#: admin/views/export.php:37
+msgid "Custom selection"
+msgstr ""
+
+#: admin/views/export.php:38
+msgid "Pick the exact folders and database tables."
+msgstr ""
+
+#: admin/views/export.php:46
+msgid "Choose folders and tables"
+msgstr ""
+
+#: admin/views/export.php:50 admin/views/export.php:55
+msgid "Filter…"
+msgstr ""
+
+#: admin/views/export.php:66 admin/views/import.php:77
+msgid "Advanced options"
+msgstr ""
+
+#: admin/views/export.php:66
+msgid "(optional, the defaults are safe)"
+msgstr ""
+
+#: admin/views/export.php:69
+msgid "Include WordPress core files"
+msgstr ""
+
+#: admin/views/export.php:69
+msgid "wp-admin, wp-includes and root files."
+msgstr ""
+
+#: admin/views/export.php:71
+msgid "Include tables without the WordPress prefix"
+msgstr ""
+
+#: admin/views/export.php:71
+msgid "Only needed when a plugin stores data in custom-named tables."
+msgstr ""
+
+#: admin/views/export.php:73
+msgid "Include wp-config.php"
+msgstr ""
+
+#: admin/views/export.php:73
+msgid ""
+"Contains your database password and secret keys. Leave off unless you know "
+"you need it."
+msgstr ""
+
+#: admin/views/export.php:74
+msgid "Also exclude these folders"
+msgstr ""
+
+#: admin/views/export.php:74
+msgid ""
+"One path per line, relative to your WordPress folder, for example wp-content/"
+"uploads/videos."
+msgstr ""
+
+#: admin/views/export.php:76
+msgid "Also exclude these database tables"
+msgstr ""
+
+#: admin/views/export.php:76
+msgid ""
+"One table per line. You can leave out the prefix and use * as a wildcard."
+msgstr ""
+
+#: admin/views/export.php:78
+msgid "Label (optional)"
+msgstr ""
+
+#: admin/views/export.php:79
+msgid "e.g. Before moving to new host"
+msgstr ""
+
+#: admin/views/export.php:81
+msgid ""
+"Cache folders, temporary files, debug logs and other backup archives are "
+"skipped automatically. Nothing WordPress needs is ever skipped automatically."
+msgstr ""
+
+#: admin/views/export.php:85
+msgid "This package contains private data."
+msgstr ""
+
+#: admin/views/export.php:86
+msgid ""
+"Your database includes customer details, order history and user accounts. "
+"Keep the file safe, transfer it securely, and delete it when you are done."
+msgstr ""
+
+#: admin/views/export.php:89
+msgid "Start export"
+msgstr ""
+
+#: admin/views/export.php:90
+msgid "You can leave this page while it runs."
+msgstr ""
+
+#: admin/views/export.php:98
+msgid "Compatibility report"
+msgstr ""
+
+#: admin/views/export.php:99
+msgid "Re-check"
+msgstr ""
+
+#: admin/views/export.php:101
+msgid ""
+"Hosting limits differ. Work is split into small resumable steps so large "
+"websites can still migrate, within what your host allows."
+msgstr ""
+
+#: admin/views/history.php:25
+msgid "All"
+msgstr ""
+
+#: admin/views/history.php:29
+msgid "Running"
+msgstr ""
+
+#. translators: %d: number
+#: admin/views/history.php:39
+#, php-format
+msgid "%d entry"
+msgid_plural "%d entries"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/history.php:42
+msgid "No entries to show."
+msgstr ""
+
+#: admin/views/history.php:47 admin/views/history.php:59
+#: includes/class-plugin.php:124
+msgid "Operation"
+msgstr ""
+
+#: admin/views/history.php:48 admin/views/history.php:60
+msgid "Date & time"
+msgstr ""
+
+#: admin/views/history.php:49 admin/views/history.php:61
+msgid "Source → Destination"
+msgstr ""
+
+#: admin/views/history.php:50 admin/views/history.php:67
+#: admin/views/history.php:78
+msgid "Package"
+msgstr ""
+
+#: admin/views/history.php:51 admin/views/history.php:68
+msgid "Duration"
+msgstr ""
+
+#: admin/views/history.php:55 admin/views/history.php:72
+msgid "Details"
+msgstr ""
+
+#: admin/views/history.php:77
+msgid "Job"
+msgstr ""
+
+#: admin/views/history.php:79
+msgid "Finished"
+msgstr ""
+
+#: admin/views/history.php:82
+msgid "What went wrong"
+msgstr ""
+
+#: admin/views/history.php:92
+msgid "Pagination"
+msgstr ""
+
+#: admin/views/history.php:99
+msgid ""
+"Logs never contain database passwords, secret keys, cookies or personal "
+"customer data."
+msgstr ""
+
+#: admin/views/import.php:24
+msgid "Choose a package"
+msgstr ""
+
+#: admin/views/import.php:25
+msgid ""
+"Use a .vwm file created by Viusoko Migration on your other website."
+msgstr ""
+
+#: admin/views/import.php:27
+msgid "Upload a file"
+msgstr ""
+
+#: admin/views/import.php:28
+msgid "Use a package on this server"
+msgstr ""
+
+#: admin/views/import.php:31
+msgid "Choose or drop a package file"
+msgstr ""
+
+#: admin/views/import.php:33
+msgid "Drop your .vwm package here"
+msgstr ""
+
+#: admin/views/import.php:34
+msgid ""
+"or click to choose a file. There is no size limit: large files are uploaded "
+"in small pieces and can resume."
+msgstr ""
+
+#: admin/views/import.php:42
+msgid ""
+"Tip: very large packages can also be copied to your server by FTP into the "
+"Backups folder and then chosen under “Use a package on this server”."
+msgstr ""
+
+#: admin/views/import.php:46
+msgid "No packages found on this server yet."
+msgstr ""
+
+#: admin/views/import.php:55
+msgid "Continue"
+msgstr ""
+
+#: admin/views/import.php:64
+msgid "Review the migration"
+msgstr ""
+
+#: admin/views/import.php:67
+msgid "What should be imported?"
+msgstr ""
+
+#: admin/views/import.php:69
+msgid "Complete website"
+msgstr ""
+
+#: admin/views/import.php:72
+msgid "Choose parts"
+msgstr ""
+
+#: admin/views/import.php:79
+msgid "Update website addresses automatically"
+msgstr ""
+
+#: admin/views/import.php:79
+msgid ""
+"Replaces the old address everywhere, including serialized plugin and page-"
+"builder data."
+msgstr ""
+
+#: admin/views/import.php:80
+msgid "Treat www and non-www as the same"
+msgstr ""
+
+#: admin/views/import.php:81
+msgid "Expected SHA-256 checksum (optional)"
+msgstr ""
+
+#: admin/views/import.php:81
+msgid ""
+"Paste the checksum shown after the export finished to prove the file was not "
+"damaged in transfer."
+msgstr ""
+
+#: admin/views/import.php:85
+msgid "Compatibility"
+msgstr ""
+
+#: admin/views/import.php:93
+msgid "Confirm and import"
+msgstr ""
+
+#: admin/views/import.php:96
+msgid "This replaces your current website."
+msgstr ""
+
+#: admin/views/import.php:97
+msgid ""
+"The selected content on this site will be overwritten. Before anything "
+"changes, a full recovery backup of this site is created, and your live "
+"database is only switched at the very end, in one step. Only import packages "
+"you created yourself or fully trust: they contain code that will run on this "
+"server."
+msgstr ""
+
+#: admin/views/import.php:99
+msgid "I understand my current website will be replaced."
+msgstr ""
+
+#: admin/views/import.php:101
+msgid "Import website"
+msgstr ""
+
+#: admin/views/import.php:102
+msgid "Choose another package"
+msgstr ""
+
+#: admin/views/import.php:109
+msgid "How importing works"
+msgstr ""
+
+#: admin/views/import.php:111
+msgid "Check"
+msgstr ""
+
+#: admin/views/import.php:111
+msgid "The package is verified byte by byte before anything is touched."
+msgstr ""
+
+#: admin/views/import.php:112
+msgid "Protect"
+msgstr ""
+
+#: admin/views/import.php:112
+msgid "A recovery backup of your current site is saved."
+msgstr ""
+
+#: admin/views/import.php:113
+msgid "Prepare"
+msgstr ""
+
+#: admin/views/import.php:113
+msgid "Files and database are staged on the side and addresses are updated."
+msgstr ""
+
+#: admin/views/import.php:114
+msgid "Switch"
+msgstr ""
+
+#: admin/views/import.php:114
+msgid "Everything goes live in one quick step."
+msgstr ""
+
+#: admin/views/import.php:116
+msgid ""
+"You may need to log in again afterwards, because the imported users replace "
+"the current ones."
+msgstr ""
+
+#: admin/views/layout.php:20
+msgid "Overview"
+msgstr ""
+
+#: admin/views/layout.php:20
+msgid ""
+"Migrate, back up and restore your WordPress website, free and without limits."
+msgstr ""
+
+#: admin/views/layout.php:21
+msgid "Create a package you can import on another host or domain."
+msgstr ""
+
+#: admin/views/layout.php:22
+msgid "Bring a website here from a Viusoko package, safely and step by step."
+msgstr ""
+
+#: admin/views/layout.php:23
+msgid "Create, download, restore and manage your backups and packages."
+msgstr ""
+
+#: admin/views/layout.php:24
+msgid "Every export, import, backup and restore, with downloadable logs."
+msgstr ""
+
+#: admin/views/layout.php:25
+msgid "Tune how migrations run. The defaults work for most websites."
+msgstr ""
+
+#: admin/views/layout.php:34
+msgid "Viusoko Migration"
+msgstr ""
+
+#: admin/views/layout.php:38
+msgid "Viusoko Migration navigation"
+msgstr ""
+
+#: admin/views/layout.php:41 admin/views/settings.php:21
+#: admin/views/settings.php:85
+msgid "Migration"
+msgstr ""
+
+#: admin/views/layout.php:52
+#, php-format
+msgid "100% free"
+msgstr ""
+
+#: admin/views/layout.php:53 admin/views/settings.php:55
+msgid "Colour mode"
+msgstr ""
+
+#: admin/views/layout.php:54
+msgid "Appearance"
+msgstr ""
+
+#: admin/views/layout.php:56
+msgid "Light mode"
+msgstr ""
+
+#: admin/views/layout.php:57
+msgid "Dark mode"
+msgstr ""
+
+#: admin/views/layout.php:70
+msgid "Last successful backup"
+msgstr ""
+
+#. translators: %s: date
+#: admin/views/layout.php:72
+#, php-format
+msgid "Backup %s"
+msgstr ""
+
+#: admin/views/layout.php:72
+msgid "No backup yet"
+msgstr ""
+
+#: admin/views/layout.php:75
+msgid "No migrations yet"
+msgstr ""
+
+#: admin/views/plugins.php:16 admin/views/plugins.php:17
+msgid "Showing the latest list from viusoko.com."
+msgstr ""
+
+#: admin/views/plugins.php:18
+msgid ""
+"viusoko.com is not reachable right now, so a saved copy of the list is shown."
+msgstr ""
+
+#: admin/views/plugins.php:19
+msgid ""
+"Showing the built-in list. It updates automatically when viusoko.com is "
+"reachable."
+msgstr ""
+
+#: admin/views/plugins.php:29
+msgid "Refresh"
+msgstr ""
+
+#: admin/views/plugins.php:48
+msgid "Coming soon"
+msgstr ""
+
+#: admin/views/plugins.php:49
+msgid "Free"
+msgstr ""
+
+#: admin/views/plugins.php:49
+msgid "Premium"
+msgstr ""
+
+#: admin/views/plugins.php:49
+msgid "Free + Premium"
+msgstr ""
+
+#: admin/views/plugins.php:59
+msgid "Learn More"
+msgstr ""
+
+#: admin/views/plugins.php:61
+msgid "Installed & active"
+msgstr ""
+
+#: admin/views/plugins.php:64
+msgid "Install Now"
+msgstr ""
+
+#: admin/views/plugins.php:72
+msgid "More on the way"
+msgstr ""
+
+#: admin/views/plugins.php:73
+msgid ""
+"New Viusoko plugins appear here automatically as soon as they are published, "
+"with no update needed."
+msgstr ""
+
+#: admin/views/settings.php:20 admin/views/settings.php:47
+msgid "General"
+msgstr ""
+
+#: admin/views/settings.php:23 admin/views/settings.php:133
+msgid "Updates"
+msgstr ""
+
+#: admin/views/settings.php:24
+msgid "Privacy"
+msgstr ""
+
+#: admin/views/settings.php:49
+msgid "Plugin language"
+msgstr ""
+
+#: admin/views/settings.php:51
+msgid "Same as the website"
+msgstr ""
+
+#: admin/views/settings.php:57
+msgid "Light"
+msgstr ""
+
+#: admin/views/settings.php:58
+msgid "Dark"
+msgstr ""
+
+#: admin/views/settings.php:59
+msgid "Follow my device"
+msgstr ""
+
+#: admin/views/settings.php:61
+msgid "Date format"
+msgstr ""
+
+#: admin/views/settings.php:63 admin/views/settings.php:70
+msgid "Same as WordPress"
+msgstr ""
+
+#: admin/views/settings.php:68
+msgid "Time format"
+msgstr ""
+
+#: admin/views/settings.php:76
+msgid "Reduce animations"
+msgstr ""
+
+#: admin/views/settings.php:77
+msgid "Show a dashboard notice when a job finishes"
+msgstr ""
+
+#: admin/views/settings.php:78
+msgid "E-mail me when a job finishes or fails"
+msgstr ""
+
+#: admin/views/settings.php:79
+msgid "Send notifications to"
+msgstr ""
+
+#: admin/views/settings.php:81
+msgid "Show Viusoko plugin suggestions on the dashboard"
+msgstr ""
+
+#: admin/views/settings.php:86
+msgid ""
+"These control speed and resource use. If your host is slow or strict, lower "
+"the values."
+msgstr ""
+
+#: admin/views/settings.php:88
+msgid "Database rows per batch"
+msgstr ""
+
+#: admin/views/settings.php:88
+msgid "How many rows are read at a time. Lower uses less memory."
+msgstr ""
+
+#: admin/views/settings.php:90
+msgid "Maximum processing time per step (seconds)"
+msgstr ""
+
+#: admin/views/settings.php:90
+msgid ""
+"Each step stops after this long and continues in the next one. Keep it below "
+"your server’s time limit."
+msgstr ""
+
+#: admin/views/settings.php:92
+msgid "File copy chunk size (KB)"
+msgstr ""
+
+#: admin/views/settings.php:94
+msgid "Archive format"
+msgstr ""
+
+#: admin/views/settings.php:96
+msgid "Compressed .vwm (smaller)"
+msgstr ""
+
+#: admin/views/settings.php:97
+msgid "Uncompressed .vwm (fastest)"
+msgstr ""
+
+#: admin/views/settings.php:99
+msgid "Compression level (1 fastest – 9 smallest)"
+msgstr ""
+
+#: admin/views/settings.php:101
+msgid "Temporary directory (optional)"
+msgstr ""
+
+#: admin/views/settings.php:101
+msgid ""
+"An absolute path with plenty of free space. Leave empty to use the private "
+"folder inside wp-content."
+msgstr ""
+
+#: admin/views/settings.php:104
+msgid "Automatic cleanup of temporary files"
+msgstr ""
+
+#: admin/views/settings.php:105
+msgid "Remove leftovers older than (hours)"
+msgstr ""
+
+#: admin/views/settings.php:108
+msgid "Always exclude these folders"
+msgstr ""
+
+#: admin/views/settings.php:108
+msgid "One per line, relative to the WordPress folder."
+msgstr ""
+
+#: admin/views/settings.php:110
+msgid "Always exclude these database tables"
+msgstr ""
+
+#: admin/views/settings.php:110
+msgid "One per line. The prefix may be omitted. * is a wildcard."
+msgstr ""
+
+#: admin/views/settings.php:118
+msgid "Keep the latest … backups"
+msgstr ""
+
+#: admin/views/settings.php:120
+msgid "Default backup type"
+msgstr ""
+
+#: admin/views/settings.php:122
+msgid "Full (database + files)"
+msgstr ""
+
+#: admin/views/settings.php:127
+msgid "Backup location (optional)"
+msgstr ""
+
+#: admin/views/settings.php:127
+msgid ""
+"An absolute folder path, ideally outside your public web folder. Leave empty "
+"for the private default."
+msgstr ""
+
+#: admin/views/settings.php:129
+msgid "Automatically delete older backups"
+msgstr ""
+
+#: admin/views/settings.php:129
+msgid ""
+"The only remaining backup or recovery point is never deleted automatically."
+msgstr ""
+
+#: admin/views/settings.php:134
+msgid "Check for updates from viusoko.com"
+msgstr ""
+
+#: admin/views/settings.php:134
+msgid ""
+"Only the plugin version, WordPress version and PHP version are sent. No "
+"licence key is needed."
+msgstr ""
+
+#: admin/views/settings.php:135
+msgid "Update channel"
+msgstr ""
+
+#: admin/views/settings.php:137
+msgid "Stable"
+msgstr ""
+
+#: admin/views/settings.php:138
+msgid "Beta (early access)"
+msgstr ""
+
+#: admin/views/settings.php:141
+msgid "Current version"
+msgstr ""
+
+#: admin/views/settings.php:142
+msgid "Last update check"
+msgstr ""
+
+#: admin/views/settings.php:142
+msgid "Never"
+msgstr ""
+
+#: admin/views/settings.php:143
+msgid "Latest version"
+msgstr ""
+
+#: admin/views/settings.php:146
+msgid "Check for updates now"
+msgstr ""
+
+#: admin/views/settings.php:150
+msgid "Privacy and cleanup"
+msgstr ""
+
+#: admin/views/settings.php:151
+msgid "These actions cannot be undone. You will be asked to confirm each one."
+msgstr ""
+
+#: admin/views/settings.php:155
+msgid "Clear migration history"
+msgstr ""
+
+#: admin/views/settings.php:155
+msgid "Removes the list of past jobs. Backups are not affected."
+msgstr ""
+
+#: admin/views/settings.php:156
+msgid "Delete temporary files"
+msgstr ""
+
+#: admin/views/settings.php:156
+msgid "Removes unfinished uploads, staging data and leftover work folders."
+msgstr ""
+
+#: admin/views/settings.php:157
+msgid "Delete all backup archives"
+msgstr ""
+
+#: admin/views/settings.php:157
+msgid ""
+"Permanently deletes every backup, export and recovery package from this "
+"server."
+msgstr ""
+
+#: admin/views/settings.php:158
+msgid "Reset plugin settings"
+msgstr ""
+
+#: admin/views/settings.php:158
+msgid "Restores every setting on this page to its default."
+msgstr ""
+
+#: admin/views/settings.php:168
+msgid "Delete all plugin data when the plugin is deleted"
+msgstr ""
+
+#: admin/views/settings.php:168
+msgid "Off by default, so reinstalling never loses your backups or history."
+msgstr ""
+
+#: admin/views/settings.php:171
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-ajax.php:158
+msgid ""
+"Another migration is already running. Wait for it to finish or open it to "
+"see its progress."
+msgstr ""
+
+#: includes/class-ajax.php:161
+msgid ""
+"The working folder inside wp-content could not be created or is not writable."
+msgstr ""
+
+#: includes/class-ajax.php:161
+msgid "Make wp-content writable for the web server, then try again."
+msgstr ""
+
+#: includes/class-ajax.php:199
+msgid "Choose at least one folder or database table to export."
+msgstr ""
+
+#: includes/class-ajax.php:234
+msgid "The selected file is empty or invalid."
+msgstr ""
+
+#: includes/class-ajax.php:237
+msgid "Only Viusoko migration packages (.vwm) can be uploaded."
+msgstr ""
+
+#: includes/class-ajax.php:237
+msgid ""
+"Export the website with Viusoko Migration on the source site first."
+msgstr ""
+
+#. translators: %s: size
+#: includes/class-ajax.php:241
+#, php-format
+msgid "There is not enough free disk space for this upload (%s needed)."
+msgstr ""
+
+#: includes/class-ajax.php:241
+msgid "Free up disk space or delete old backups."
+msgstr ""
+
+#: includes/class-ajax.php:263 includes/class-ajax.php:278
+#: includes/class-ajax.php:323
+msgid "Upload not found."
+msgstr ""
+
+#: includes/class-ajax.php:282
+msgid "Chunk out of order."
+msgstr ""
+
+#: includes/class-ajax.php:285
+msgid "The chunk was not received. Your server may limit upload size."
+msgstr ""
+
+#: includes/class-ajax.php:289
+msgid "Invalid chunk size."
+msgstr ""
+
+#: includes/class-ajax.php:299
+msgid "This file is not a Viusoko migration package."
+msgstr ""
+
+#: includes/class-ajax.php:327
+msgid "The upload is incomplete."
+msgstr ""
+
+#: includes/class-ajax.php:327
+msgid "Try the upload again."
+msgstr ""
+
+#: includes/class-ajax.php:335 includes/class-ajax.php:382
+msgid "Export the package again on the source site."
+msgstr ""
+
+#: includes/class-ajax.php:342
+msgid "The package could not be saved."
+msgstr ""
+
+#: includes/class-ajax.php:375 includes/class-ajax.php:473
+#: includes/class-ajax.php:629 includes/class-ajax.php:649
+#: includes/class-ajax.php:753
+msgid "Package not found."
+msgstr ""
+
+#: includes/class-ajax.php:392
+msgid "Package format"
+msgstr ""
+
+#: includes/class-ajax.php:392
+msgid "Created by a newer plugin version. Update this plugin first."
+msgstr ""
+
+#: includes/class-ajax.php:393
+msgid "Single-site"
+msgstr ""
+
+#: includes/class-ajax.php:393
+msgid "Multisite networks are not supported."
+msgstr ""
+
+#: includes/class-ajax.php:395 includes/class-system-info.php:36
+msgid "WordPress version"
+msgstr ""
+
+#. translators: 1: source version 2: this version
+#: includes/class-ajax.php:395 includes/class-ajax.php:396
+#, php-format
+msgid "Package: %1$s, this site: %2$s"
+msgstr ""
+
+#: includes/class-ajax.php:395
+msgid "update WordPress here after importing."
+msgstr ""
+
+#: includes/class-ajax.php:396 includes/class-system-info.php:35
+msgid "PHP version"
+msgstr ""
+
+#: includes/class-ajax.php:398
+msgid "Table prefix"
+msgstr ""
+
+#: includes/class-ajax.php:398
+#, php-format
+msgid "Differs (%1$s → %2$s). Tables are renamed automatically."
+msgstr ""
+
+#: includes/class-ajax.php:405 includes/class-system-info.php:76
+msgid "Database permissions"
+msgstr ""
+
+#: includes/class-ajax.php:409 includes/class-ajax.php:411
+msgid "Disk space"
+msgstr ""
+
+#: includes/class-ajax.php:409
+#, php-format
+msgid "About %s needed (free space not reported by your host)."
+msgstr ""
+
+#: includes/class-ajax.php:411
+#, php-format
+msgid "About %1$s needed, %2$s available."
+msgstr ""
+
+#: includes/class-ajax.php:415
+msgid "Plugins"
+msgstr ""
+
+#: includes/class-ajax.php:416
+msgid "Themes"
+msgstr ""
+
+#: includes/class-ajax.php:417
+msgid "Media & uploads"
+msgstr ""
+
+#: includes/class-ajax.php:418
+msgid "Must-use plugins"
+msgstr ""
+
+#: includes/class-ajax.php:419
+msgid "Other wp-content files"
+msgstr ""
+
+#: includes/class-ajax.php:420
+msgid "Other files in the site root"
+msgstr ""
+
+#: includes/class-ajax.php:421
+msgid "WordPress core files"
+msgstr ""
+
+#: includes/class-ajax.php:476
+msgid ""
+"Please confirm that you understand your current website will be replaced."
+msgstr ""
+
+#: includes/class-ajax.php:499
+msgid "Choose at least one part of the package to import."
+msgstr ""
+
+#: includes/class-ajax.php:503
+msgid "Ask your host to grant the database user full privileges."
+msgstr ""
+
+#: includes/class-ajax.php:550
+msgid "Unknown job or invalid token."
+msgstr ""
+
+#: includes/class-ajax.php:635
+msgid "Invalid job."
+msgstr ""
+
+#: includes/class-ajax.php:664
+msgid "A migration is running. Please wait until it has finished."
+msgstr ""
+
+#: includes/class-ajax.php:669
+#, php-format
+msgid "%d history entry deleted."
+msgid_plural "%d history entries deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-ajax.php:674
+#, php-format
+msgid "%d temporary item deleted."
+msgid_plural "%d temporary items deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-ajax.php:678
+#, php-format
+msgid "%d package deleted."
+msgid_plural "%d packages deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-ajax.php:682
+msgid "Settings were reset to their defaults."
+msgstr ""
+
+#: includes/class-ajax.php:685
+msgid "Unknown action."
+msgstr ""
+
+#: includes/class-ajax.php:727
+msgid "You do not have permission to install plugins."
+msgstr ""
+
+#: includes/class-ajax.php:746
+msgid "You are not allowed to download this file."
+msgstr ""
+
+#: includes/class-ajax.php:749
+msgid "Too many downloads. Please wait a minute."
+msgstr ""
+
+#: includes/class-ajax.php:766
+msgid "You are not allowed to download this log."
+msgstr ""
+
+#: includes/class-ajax.php:774
+msgid "The log is no longer available."
+msgstr ""
+
+#. translators: %s: PHP version
+#: includes/class-installer.php:33
+#, php-format
+msgid ""
+"Viusoko Migration requires PHP 8.1 or newer. Your server runs PHP "
+"%s."
+msgstr ""
+
+#: includes/class-installer.php:34
+msgid "Plugin activation failed"
+msgstr ""
+
+#: includes/class-installer.php:40
+msgid "Viusoko Migration requires WordPress 6.0 or newer."
+msgstr ""
+
+#. translators: 1: operation 2: status
+#: includes/class-plugin.php:123
+#, php-format
+msgid "[%1$s] %2$s %3$s"
+msgstr ""
+
+#: includes/class-promo.php:79
+msgid "viusoko.com could not be reached. Showing saved information."
+msgstr ""
+
+#: includes/class-promo.php:83
+msgid "The product list had an unexpected format."
+msgstr ""
+
+#: includes/class-promo.php:88
+msgid "Product list updated."
+msgstr ""
+
+#: includes/class-promo.php:159
+msgid "This plugin cannot be installed from here."
+msgstr ""
+
+#: includes/class-promo.php:172
+msgid "No downloadable release is published for this plugin yet."
+msgstr ""
+
+#: includes/class-promo.php:192
+msgid ""
+"The plugin could not be installed. WordPress may need FTP credentials for "
+"this server."
+msgstr ""
+
+#: includes/class-security.php:31
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/class-security.php:34
+msgid "Your session expired. Please reload the page and try again."
+msgstr ""
+
+#: includes/class-security.php:37
+msgid "Too many requests. Please wait a moment."
+msgstr ""
+
+#: includes/class-system-info.php:35
+msgid "PHP 8.1 or newer is required."
+msgstr ""
+
+#: includes/class-system-info.php:37
+msgid "Single-site installation"
+msgstr ""
+
+#: includes/class-system-info.php:37
+msgid "Multisite network"
+msgstr ""
+
+#: includes/class-system-info.php:37 includes/class-system-info.php:62
+msgid "Yes"
+msgstr ""
+
+#: includes/class-system-info.php:37
+msgid "WordPress Multisite networks are not supported yet."
+msgstr ""
+
+#: includes/class-system-info.php:40
+msgid "Compression (zlib)"
+msgstr ""
+
+#: includes/class-system-info.php:41
+msgid "Database driver (mysqli)"
+msgstr ""
+
+#: includes/class-system-info.php:42
+msgid "Checksums (hash)"
+msgstr ""
+
+#: includes/class-system-info.php:46
+msgid "ZipArchive (used by WordPress updates)"
+msgstr ""
+
+#: includes/class-system-info.php:47
+msgid "Sodium (update signatures)"
+msgstr ""
+
+#: includes/class-system-info.php:50
+msgid "Available"
+msgstr ""
+
+#: includes/class-system-info.php:50
+msgid "Missing"
+msgstr ""
+
+#: includes/class-system-info.php:50
+msgid "Ask your host to enable this PHP extension."
+msgstr ""
+
+#: includes/class-system-info.php:54
+msgid "PHP memory limit"
+msgstr ""
+
+#: includes/class-system-info.php:54 includes/class-system-info.php:56
+msgid "Unlimited"
+msgstr ""
+
+#: includes/class-system-info.php:54
+msgid "Migrations use small batches, so low limits only make them slower."
+msgstr ""
+
+#: includes/class-system-info.php:56
+msgid "PHP execution time"
+msgstr ""
+
+#: includes/class-system-info.php:56
+msgid ""
+"Work is split into short steps, so a low limit does not stop a migration."
+msgstr ""
+
+#: includes/class-system-info.php:59
+msgid "Maximum upload size"
+msgstr ""
+
+#: includes/class-system-info.php:59
+msgid "Not a limit: packages are uploaded in small pieces."
+msgstr ""
+
+#: includes/class-system-info.php:62
+msgid "Working folder writable"
+msgstr ""
+
+#: includes/class-system-info.php:62
+msgid "No"
+msgstr ""
+
+#: includes/class-system-info.php:62
+msgid "Make wp-content writable for the web server user."
+msgstr ""
+
+#: includes/class-system-info.php:67
+msgid "A migration needs room for the package plus temporary files."
+msgstr ""
+
+#: includes/class-system-info.php:76
+msgid "Create, alter and rename tables allowed"
+msgstr ""
+
+#: includes/class-system-info.php:76
+msgid "Limited"
+msgstr ""
+
+#: includes/class-system-info.php:77
+msgid "Database server"
+msgstr ""
+
+#: includes/class-system-info.php:80
+msgid "Backups are not publicly reachable"
+msgstr ""
+
+#: includes/class-system-info.php:80
+msgid "Protected"
+msgstr ""
+
+#: includes/class-system-info.php:80
+msgid "Exposed"
+msgstr ""
+
+#: includes/class-system-info.php:80
+msgid "Could not test"
+msgstr ""
+
+#: includes/class-system-info.php:80
+msgid ""
+"Your server serves files from the working folder. Set a Backup location "
+"outside the web root in Settings."
+msgstr ""
+
+#: includes/class-system-info.php:80
+msgid "Downloads always go through an authenticated WordPress request."
+msgstr ""
+
+#: includes/class-system-info.php:84
+msgid "Hosting environment"
+msgstr ""
+
+#: includes/class-updater.php:311
+msgid "Free, unlimited WordPress migration and backup by Viusoko."
+msgstr ""
+
+#: includes/class-updater.php:312
+msgid "No changelog was provided."
+msgstr ""
+
+#: includes/class-updater.php:345
+msgid "The update location is not trusted."
+msgstr ""
+
+#: includes/class-updater.php:353
+msgid "The update server did not authorise this download."
+msgstr ""
+
+#: includes/class-updater.php:357
+msgid "The update checksum changed between requests. Please try again."
+msgstr ""
+
+#: includes/class-updater.php:386
+msgid "The downloaded update failed its checksum and was discarded."
+msgstr ""
+
+#: includes/class-updater.php:391
+msgid "The update is not signed, so it was rejected."
+msgstr ""
+
+#: includes/class-updater.php:396
+msgid "The update signature is invalid and it was discarded."
+msgstr ""
+
+#: includes/class-updater.php:404
+msgid "The downloaded update is not a valid ZIP file."
+msgstr ""
+
+#: includes/class-updater.php:411
+msgid "The update contains unexpected files and was rejected."
+msgstr ""
+
+#: includes/class-updater.php:419
+msgid "The update package does not match the announced version."
+msgstr ""
+
+#: admin/class-admin.php
+msgid "Saving…"
+msgstr ""
+
+#: admin/class-admin.php
+msgid "Deleting…"
+msgstr ""
+
+#: admin/class-admin.php
+msgid "Deleted successfully."
+msgstr ""
